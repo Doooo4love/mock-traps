@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mock-traps"
+version = "0.1.0"
+description = "Scan Python tests for mock mistakes that pass while testing nothing: patching where defined, typo'd assertions, unspec'd mocks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+mock-traps = "mock_traps.cli:main"
+
+[tool.setuptools]
+packages = ["mock_traps"]
